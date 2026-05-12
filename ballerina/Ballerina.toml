@@ -1,0 +1,54 @@
+[package]
+org = "ballerinax"
+name = "microsoft.dynamics365.commerce"
+version = "0.1.0"
+authors = ["Ballerina"]
+keywords = ["Name/Microsoft Dynamics 365 Commerce", "Area/Retail & Commerce", "Vendor/Microsoft", "Dynamics365", "Commerce", "Retail", "POS", "Type/Connector"]
+repository = "https://github.com/ballerina-platform/module-ballerinax-microsoft.dynamics365.commerce"
+icon = "icon.png"
+license = ["Apache-2.0"]
+distribution = "2201.13.0"
+export = [
+    "microsoft.dynamics365.commerce",
+    "microsoft.dynamics365.commerce.common",
+    "microsoft.dynamics365.commerce.asset",
+    "microsoft.dynamics365.commerce.bank",
+    "microsoft.dynamics365.commerce.budget",
+    "microsoft.dynamics365.commerce.collections",
+    "microsoft.dynamics365.commerce.core",
+    "microsoft.dynamics365.commerce.cost",
+    "microsoft.dynamics365.commerce.customer",
+    "microsoft.dynamics365.commerce.dimension",
+    "microsoft.dynamics365.commerce.engineering",
+    "microsoft.dynamics365.commerce.expense",
+    "microsoft.dynamics365.commerce.fiscal",
+    "microsoft.dynamics365.commerce.inventory",
+    "microsoft.dynamics365.commerce.iot",
+    "microsoft.dynamics365.commerce.ledger",
+    "microsoft.dynamics365.commerce.mcr",
+    "microsoft.dynamics365.commerce.misc",
+    "microsoft.dynamics365.commerce.payment",
+    "microsoft.dynamics365.commerce.planning",
+    "microsoft.dynamics365.commerce.pricing",
+    "microsoft.dynamics365.commerce.product",
+    "microsoft.dynamics365.commerce.production",
+    "microsoft.dynamics365.commerce.project",
+    "microsoft.dynamics365.commerce.publicsector",
+    "microsoft.dynamics365.commerce.purchase",
+    "microsoft.dynamics365.commerce.quality",
+    "microsoft.dynamics365.commerce.rebates",
+    "microsoft.dynamics365.commerce.retail_a",
+    "microsoft.dynamics365.commerce.retail_b",
+    "microsoft.dynamics365.commerce.route",
+    "microsoft.dynamics365.commerce.sales",
+    "microsoft.dynamics365.commerce.shipping",
+    "microsoft.dynamics365.commerce.system",
+    "microsoft.dynamics365.commerce.tax",
+    "microsoft.dynamics365.commerce.transfer",
+    "microsoft.dynamics365.commerce.vendor",
+    "microsoft.dynamics365.commerce.warehouse",
+    "microsoft.dynamics365.commerce.mock.server",
+]
+
+[build-options]
+observabilityIncluded=true
